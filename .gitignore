@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.venv/
+.env
+results/llm_cache/
+results/*.sqlite
+results/*.sqlite-*
+results/eval_log.txt
